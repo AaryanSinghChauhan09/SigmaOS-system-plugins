@@ -1,6 +1,6 @@
 ---
 name: sigmaos-system-plugins-maintenance
-description: Maintain SigmaOS-system-plugins (system): System plugins component for SigmaOS
+description: "Maintain SigmaOS-system-plugins (system): System plugins component for SigmaOS"
 ---
 
 # SigmaOS-system-plugins Maintenance & Parity Skill
