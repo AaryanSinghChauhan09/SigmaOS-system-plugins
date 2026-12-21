@@ -7,7 +7,7 @@ description = "system-plugins — plugin manifest discovery and registry resolut
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-system-plugins"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
