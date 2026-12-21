@@ -3,7 +3,7 @@ name = "SigmaOS-system-plugins"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "System plugins component for SigmaOS"
+description = "system-plugins — plugin manifest discovery and registry resolution"
 upstream = []
 
 [contract]
