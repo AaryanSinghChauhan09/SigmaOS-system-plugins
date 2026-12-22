@@ -4,7 +4,7 @@ system-plugins — plugin manifest discovery and registry resolution
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-system-plugins`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
