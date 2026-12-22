@@ -1,6 +1,6 @@
 # SigmaOS-system-plugins
 
-- **Description:** System plugins component for SigmaOS
+- **Description:** system-plugins — plugin manifest discovery and registry resolution
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~567 non-empty LOC
 - **Tests:** `tests/` present

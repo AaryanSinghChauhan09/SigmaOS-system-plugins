@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** System plugins component for SigmaOS
+- **Description:** system-plugins — plugin manifest discovery and registry resolution
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-system-plugins` · Version `0.1.0` · Kind `system_core` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
