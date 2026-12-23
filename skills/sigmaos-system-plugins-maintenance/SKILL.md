@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-system-plugins` code, tests, manifest
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-system-plugins" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
