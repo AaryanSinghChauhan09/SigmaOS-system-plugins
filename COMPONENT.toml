@@ -3,7 +3,7 @@ name = "SigmaOS-system-plugins"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "system-plugins — plugin manifest discovery and registry resolution"
+description = "Plugin manifest discovery and registry resolution"
 license = "GPL-3.0-or-later"
 upstream = []
 

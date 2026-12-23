@@ -4,7 +4,7 @@ System plugins component for SigmaOS
 
 ## Overview
 
-`SigmaOS-system-plugins` — system-plugins — plugin manifest discovery and registry resolution. It follows the fleet-wide
+`SigmaOS-system-plugins` — Plugin manifest discovery and registry resolution. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

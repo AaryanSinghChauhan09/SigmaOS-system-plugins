@@ -1,6 +1,6 @@
 # SigmaOS-system-plugins Component Wiki
 
-system-plugins — plugin manifest discovery and registry resolution
+Plugin manifest discovery and registry resolution
 
 ## Component contract
 

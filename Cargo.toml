@@ -3,7 +3,7 @@ name = "SigmaOS-system-plugins"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "system-plugins — plugin manifest discovery and registry resolution"
+description = "Plugin manifest discovery and registry resolution"
 
 [lib]
 name = "system_plugins"
